@@ -2,15 +2,16 @@
 
 # Brain Tumour MRI Classification: Leakage-Aware, Calibrated and Explainable EfficientNet-B0
 
-[![Live demo](https://img.shields.io/badge/live_demo-NEURO%2F%2FSCAN-2DD4BF?logo=githubpages&logoColor=black)](https://nishthaakalia.github.io/brain-tumor-mri-classification/)
-[![White paper](https://img.shields.io/badge/white_paper-PDF-22D3EE)](v2/paper/brain_tumor_mri_white_paper.pdf)
-[![Documentation](https://img.shields.io/badge/docs-documentation%2F-0F766E)](documentation/README.md)
+[![Live demo](https://img.shields.io/badge/live_demo-NEURO%2F%2FSCAN-E8B04A?logo=githubpages&logoColor=black)](https://nishthaakalia.github.io/brain-tumor-mri-classification/)
+[![Portfolio website](https://img.shields.io/badge/Portfolio-nishthaakalia.github.io-E8B04A&logo=googlechrome&logoColor=0F1B3D)](https://nishthaakalia.github.io/)
+[![White paper](https://img.shields.io/badge/white_paper-PDF-1F3A8A)](v2/paper/brain_tumor_mri_white_paper.pdf)
+[![Documentation](https://img.shields.io/badge/docs-documentation%2F-0F1B3D)](documentation/README.md)
 ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CPU-EE4C2C?logo=pytorch&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 
-**[▶ Live demo: NEURO//SCAN](https://nishthaakalia.github.io/brain-tumor-mri-classification/)** · **[📄 White paper (PDF)](v2/paper/brain_tumor_mri_white_paper.pdf)** ·
-**[📚 Documentation](documentation/README.md)**
+**[Live demo: NEURO//SCAN](https://nishthaakalia.github.io/brain-tumor-mri-classification/)** · **[White paper (PDF)](v2/paper/brain_tumor_mri_white_paper.pdf)** ·
+**[Documentation](documentation/README.md)**
 
 </div>
 
@@ -109,13 +110,14 @@ The white paper's 28 references with DOIs/URLs, plus dataset and software citati
 [MIT](LICENSE) © 2026 Nishtha Kalia. Dataset © its Kaggle author and source collections (CC BY 4.0); EfficientNet-B0
 weights from timm (Apache-2.0); ONNX Runtime Web by Microsoft (MIT); Captum (BSD-3-Clause).
 
-## 🔗 Other repositories by Nishtha Kalia
+## Other repositories by Nishtha Kalia
 
 | Repository | Description | Live |
 |---|---|---|
 | [nishthaakalia](https://github.com/nishthaakalia/nishthaakalia) | My GitHub profile: Computer Vision & medical imaging AI portfolio, projects, publications and preprints | [profile](https://github.com/nishthaakalia) |
-| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [▶ open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
-| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/beed-ml-study/) |
-| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/pan-cancer-classification/) |
+| [nishthaakalia.github.io](https://github.com/nishthaakalia/nishthaakalia.github.io) | Portfolio website: Computer Vision & Deep Learning Engineer (Medical Imaging AI), projects, research and publications | [Open](https://nishthaakalia.github.io/) |
+| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [Open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
+| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [Open](https://nishthaakalia.github.io/beed-ml-study/) |
+| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [Open](https://nishthaakalia.github.io/pan-cancer-classification/) |
 | [responsible-ai-uci-adult](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Responsible AI audit on UCI Adult: fairness with bootstrap CIs, SHAP/LIME/permutation explanation audit, governance crosswalk | — |
 | [Agentic-Engineering-Ebook](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | *Agentic Engineering*: a practical notebook-book on building secure, human-centred multi-tenant SaaS with AI coding agents (my role: contributor) | — |
