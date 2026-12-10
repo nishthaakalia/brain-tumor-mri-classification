@@ -17,6 +17,8 @@
 
 > ⚠️ Research and education project, **not a medical device**. Do not use it for diagnosis or treatment decisions.
 
+> **Capstone project** of the **Joint Certificate Programme in AI & ML (IIT Ropar × NIELIT Ropar)**.
+
 Four-way classification of brain MRI slices (glioma, meningioma, pituitary tumour, no tumour) on the Kaggle
 [Brain Tumor MRI Dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset), with evaluation
 hygiene first: a perceptual-hash audit of near-duplicates shared by the official Training and Testing folders, a
