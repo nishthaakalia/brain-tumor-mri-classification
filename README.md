@@ -113,9 +113,9 @@ weights from timm (Apache-2.0); ONNX Runtime Web by Microsoft (MIT); Captum (BSD
 
 | Repository | Description | Live |
 |---|---|---|
-| [nishthaakalia](https://github.com/nishthaakalia/nishthaakalia) | My GitHub profile: Computer Vision &amp; medical imaging AI portfolio, projects, publications and preprints | [profile](https://github.com/nishthaakalia) |
+| [nishthaakalia](https://github.com/nishthaakalia/nishthaakalia) | My GitHub profile: Computer Vision & medical imaging AI portfolio, projects, publications and preprints | [profile](https://github.com/nishthaakalia) |
 | [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [▶ open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
-| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of lightweight seizure-type classifiers | — |
-| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Multi-class pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence testing, calibration, conformal reliability and data efficiency | — |
+| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of seizure-type classifiers, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/beed-ml-study/) |
+| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence, calibration, conformal reliability and data efficiency, with an interactive results explorer | [▶ open](https://nishthaakalia.github.io/pan-cancer-classification/) |
 | [responsible-ai-uci-adult](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Responsible AI audit on UCI Adult: fairness with bootstrap CIs, SHAP/LIME/permutation explanation audit, governance crosswalk | — |
 | [Agentic-Engineering-Ebook](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | *Agentic Engineering*: a practical notebook-book on building secure, human-centred multi-tenant SaaS with AI coding agents (my role: contributor) | — |
