@@ -97,6 +97,9 @@ Several seeds, an external test set, patient-level data, stronger duplicate dete
 better uncertainty and out-of-distribution checks, and tumour masks to test explanation localisation:
 [future work](documentation/future_work.md).
 
+## Preprint
+[Memorised, Not Diagnosed? Auditing Near-duplicate Leakage, Calibration and Explanation Faithfulness in Brain Tumour MRI Classification](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020). *[SSRN preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7736020)*, 2026.
+
 ## References
 The white paper's 28 references with DOIs/URLs, plus dataset and software citations, are in
 [references](documentation/references.md) and [`references.bib`](references.bib). To cite this project, use
@@ -105,3 +108,14 @@ The white paper's 28 references with DOIs/URLs, plus dataset and software citati
 ## License
 [MIT](LICENSE) © 2026 Nishtha Kalia. Dataset © its Kaggle author and source collections (CC BY 4.0); EfficientNet-B0
 weights from timm (Apache-2.0); ONNX Runtime Web by Microsoft (MIT); Captum (BSD-3-Clause).
+
+## 🔗 Other repositories by Nishtha Kalia
+
+| Repository | Description | Live |
+|---|---|---|
+| [nishthaakalia](https://github.com/nishthaakalia/nishthaakalia) | My GitHub profile: Computer Vision &amp; medical imaging AI portfolio, projects, publications and preprints | [profile](https://github.com/nishthaakalia) |
+| [brain-tumor-mri-classification](https://github.com/nishthaakalia/brain-tumor-mri-classification) | Brain tumour MRI classification (glioma, meningioma, pituitary, no tumour): near-duplicate leakage audit, calibrated EfficientNet-B0, 6 sanity-checked XAI methods, in-browser ONNX demo | [▶ open](https://nishthaakalia.github.io/brain-tumor-mri-classification/) |
+| [beed-ml-study](https://github.com/nishthaakalia/beed-ml-study) | Bangalore EEG Epilepsy Dataset (BEED): provenance audit, temporal-leakage analysis and leakage-aware benchmark of lightweight seizure-type classifiers | — |
+| [pan-cancer-classification](https://github.com/nishthaakalia/pan-cancer-classification) | Multi-class pan-cancer tumour-type classification on UCI TCGA RNA-Seq: leakage, equivalence testing, calibration, conformal reliability and data efficiency | — |
+| [responsible-ai-uci-adult](https://github.com/nishthaakalia/responsible-ai-uci-adult) | Responsible AI audit on UCI Adult: fairness with bootstrap CIs, SHAP/LIME/permutation explanation audit, governance crosswalk | — |
+| [Agentic-Engineering-Ebook](https://github.com/nishthaakalia/Agentic-Engineering-Ebook) | *Agentic Engineering*: a practical notebook-book on building secure, human-centred multi-tenant SaaS with AI coding agents (my role: contributor) | — |
